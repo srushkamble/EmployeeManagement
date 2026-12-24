@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/1.Presentation Layer/">
+    <Project Path="EmployeeManagement/EmployeeManagement.csproj" />
+  </Folder>
+  <Folder Name="/2.Business Logic Layer/">
+    <Project Path="EmployeeManagement.BLL/EmployeeManagement.BLL.csproj" />
+  </Folder>
+  <Folder Name="/3. DataContext Layer/">
+    <Project Path="EmployeeManagement.DAL/EmployeeManagement.DAL.csproj" />
+  </Folder>
+</Solution>

@@ -1,0 +1,21 @@
+# Environment variables and secrets
+.env
+.env.*
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Build output
+**/bin/
+**/obj/
+
+# Visual Studio temporary files
+*.cache
+
+# IDE files
+.vscode/
+
+# Git
+.git/
