@@ -1,0 +1,25 @@
+
+name: Deploy EmployeeManagement API
+
+on:
+  workflow_dispatch:
+
+jobs:
+  deploy:
+    runs-on: self-hosted
+
+    steps:
+      - name: Pull latest Docker image
+        run: docker pull ghcr.io/srushkamble/employeemanagement:latest
+
+      - name: Stop old container
+        run: |
+          docker stop employeemanagement-api || exit 0
+
+      - name: Remove old container
+        run: |
+          docker rm employeemanagement-api || exit 0
+
+      - name: Start new container
+        run: |
+          docker run -d -p 8080:8080 --env-file "D:\My Projects\EmployeeManagement\.env" --name employeemanagement-api ghcr.io/srushkamble/employeemanagement:latest
