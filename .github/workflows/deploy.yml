@@ -18,6 +18,11 @@ jobs:
 
     runs-on: self-hosted
 
+    defaults:
+            run:
+                shell: cmd
+
+
     steps:
       - name: Pull latest Docker image
         run: docker pull ghcr.io/srushkamble/employeemanagement:latest
